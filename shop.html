@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Boutique — Bois Ivoire</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900">
+<header class="bg-amber-900 text-white p-4"><div class="max-w-6xl mx-auto flex justify-between items-center"><div class="font-bold">Bois Ivoire</div><nav class="space-x-4"><a href="index.html">Accueil</a><a href="shop.html">Boutique</a><a href="about.html">À propos</a></nav></div></header>
+<main class="max-w-6xl mx-auto p-6">
+  <h1 class="text-3xl font-bold text-amber-900 mb-6">Notre catalogue</h1>
+  <div id="product-grid" class="grid lg:grid-cols-3 md:grid-cols-2 gap-6"></div>
+  <aside id="cart-panel" class="fixed right-4 bottom-4 w-80 bg-white rounded-lg shadow p-4 hidden">
+    <h3 class="font-semibold">Panier</h3>
+    <ul id="cart-list" class="mt-2 space-y-2 max-h-48 overflow-auto"></ul>
+    <div class="mt-4 flex justify-between items-center">
+      <div><strong>Total:</strong> <span id="cart-total">0</span> FCFA</div>
+      <button id="view-cart" class="bg-amber-900 text-white px-3 py-2 rounded">Commander</button>
+    </div>
+  </aside>
+</main>
+<script src="assets/main_full.js"></script>
+</body>
+</html>
